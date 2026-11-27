@@ -1,0 +1,17 @@
+Order_ID,Product,Category,Quantity,Price,Revenue
+1001,Laptop,Electronics,2,50000,100000.0
+1002,Mobile,Electronics,3,20000,60000.0
+1003,Office Chair,Furniture,4,3500,14000.0
+1004,Study Table,Furniture,2,7000,14000.0
+1005,Headphones,Electronics,5,1500,7500.0
+1006,Notebook,Stationery,10,80,800.0
+1007,Pen Pack,Stationery,8,120,960.0
+1008,Monitor,Electronics,2,12000,24000.0
+1009,Bookshelf,Furniture,1,9000,9000.0
+1010,Printer,Electronics,1,8500,
+1011,Desk Lamp,Furniture,3,900,2700.0
+1012,Marker Set,Stationery,6,150,900.0
+1013,Tablet,Electronics,2,18000,36000.0
+1014,Storage Box,,5,400,2000.0
+1015,Wireless Mouse,Electronics,4,750,3000.0
+1003,Office Chair,Furniture,4,3500,14000.0
